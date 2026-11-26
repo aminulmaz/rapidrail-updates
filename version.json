@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "updated_at": "2026-11-26",
+  "trains": 3441,
+  "stations": 9269,
+  "stops": 77612,
+  "size_mb": 2.96,
+  "download_url": "https://cdn.jsdelivr.net/gh/aminulmaz/rapidrail-updates@main/railway.db.gz"
+}
